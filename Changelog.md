@@ -1,1 +1,1 @@
-[changelog](hotfix-test/CHANGELOG.md)
+[changelog](CHANGELOG.md)
